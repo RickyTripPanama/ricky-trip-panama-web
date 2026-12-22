@@ -301,7 +301,7 @@ faqs: [
   ['E se eu não encontrar minha pergunta aqui?', 'Entre em contato conosco à vontade. Nossa equipe está pronta para orientar você e ajudar a planejar sua visita ao Panamá.']
 ],
 faqContact: 'Tem outra pergunta? Fale conosco'
-
+  },
 };
 const wa = (message) => `https://wa.me/${PHONE}?text=${encodeURIComponent(message)}`;
 
