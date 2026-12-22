@@ -93,7 +93,10 @@ storyParagraphs: [
 ],
 storyFounder: 'Fundador y CEO de Ricky Trip Panamá',
 storyQuote: 'Dios puede convertir los momentos más difíciles en el comienzo de algo extraordinario.',
-
+missionTitle: 'Nuestra misión',
+missionText: 'Ofrecer experiencias turísticas auténticas, seguras y bien organizadas, compartiendo la riqueza natural, cultural e histórica de Panamá. Nos comprometemos a brindar atención cercana, respeto, confianza y calidad en cada recorrido.',
+visionTitle: 'Nuestra visión',
+visionText: 'Convertirnos en una empresa turística panameña reconocida a nivel nacional e internacional, creando alianzas con agencias y operadores de diferentes países, ampliando nuestras experiencias y siendo una referencia para descubrir Panamá de una manera diferente.',
 faqTitle: 'Preguntas frecuentes',
 faqSubtitle: 'Queremos que disfrutes Panamá desde el primer momento. Aquí respondemos algunas de las dudas más comunes.',
 faqs: [
@@ -211,7 +214,10 @@ storyParagraphs: [
 ],
 storyFounder: 'Founder and CEO of Ricky Trip Panama',
 storyQuote: 'God can turn the most difficult moments into the beginning of something extraordinary.',
-
+missionTitle: 'Our Mission',
+missionText: 'To offer authentic, safe and well-organized tourism experiences, sharing the natural, cultural and historical richness of Panama. We are committed to providing personal attention, respect, trust and quality on every tour.',
+visionTitle: 'Our Vision',
+visionText: 'To become a nationally and internationally recognized Panamanian tourism company, building partnerships with travel agencies and operators from different countries, expanding our experiences and becoming a reference for discovering Panama in a different way.',
 
 faqTitle: 'Frequently Asked Questions',
 faqSubtitle: 'We want you to enjoy Panama from the very beginning. Here are answers to some of our most common questions.',
@@ -330,7 +336,10 @@ storyParagraphs: [
 ],
 storyFounder: 'Fundador e CEO da Ricky Trip Panamá',
 storyQuote: 'Deus pode transformar os momentos mais difíceis no começo de algo extraordinário.',
-
+missionTitle: 'Nossa missão',
+missionText: 'Oferecer experiências turísticas autênticas, seguras e bem organizadas, compartilhando a riqueza natural, cultural e histórica do Panamá. Nosso compromisso é proporcionar atendimento próximo, respeito, confiança e qualidade em cada passeio.',
+visionTitle: 'Nossa visão',
+visionText: 'Tornar-nos uma empresa turística panamenha reconhecida nacional e internacionalmente, criando parcerias com agências e operadores de diferentes países, ampliando nossas experiências e sendo uma referência para descobrir o Panamá de uma maneira diferente.',
 faqTitle: 'Perguntas frequentes',
 faqSubtitle: 'Queremos que você aproveite o Panamá desde o primeiro momento. Aqui respondemos algumas das dúvidas mais comuns.',
 faqs: [
@@ -470,7 +479,31 @@ export default function App() {
           </div>
           <p className="story-quote">{t.storyQuote}</p>
         </div>
+            </section>
+
+      <section className="mission-vision-section" id="mision">
+        <div className="mission-vision-header">
+          <div className="eyebrow">
+            <span/> RICKY TRIP PANAMÁ
+          </div>
+          <h2>{t.missionTitle} & {t.visionTitle}</h2>
+        </div>
+
+        <div className="mission-vision-grid">
+          <div className="mission-card">
+            <div className="mission-icon">✦</div>
+            <h3>{t.missionTitle}</h3>
+            <p>{t.missionText}</p>
+          </div>
+
+          <div className="vision-card">
+            <div className="mission-icon">✧</div>
+            <h3>{t.visionTitle}</h3>
+            <p>{t.visionText}</p>
+          </div>
+        </div>
       </section>
+
       <section className="faq-section" id="preguntas">
 
         <div className="faq-inner">
