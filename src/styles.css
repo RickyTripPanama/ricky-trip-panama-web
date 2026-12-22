@@ -454,3 +454,81 @@
     padding: 48px 24px 58px;
   }
 }
+/* MISION Y VISION - RICKY TRIP */
+.mission-vision-section {
+  padding: 85px 24px;
+  background: #f7f6f1;
+  color: #17372e;
+}
+
+.mission-vision-header {
+  max-width: 900px;
+  margin: 0 auto 45px;
+  text-align: center;
+}
+
+.mission-vision-header .eyebrow {
+  color: #a88745;
+  letter-spacing: 3px;
+}
+
+.mission-vision-header h2 {
+  color: #17372e;
+  font-size: clamp(30px, 5vw, 44px);
+  line-height: 1.2;
+  margin-top: 16px;
+}
+
+.mission-vision-grid {
+  max-width: 1050px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 25px;
+}
+
+.mission-card,
+.vision-card {
+  background: #fff;
+  border: 1px solid #e8e4d9;
+  border-radius: 16px;
+  padding: 38px;
+  box-shadow: 0 12px 35px rgba(23, 55, 46, 0.06);
+}
+
+.mission-icon {
+  color: #b08c48;
+  font-size: 32px;
+  margin-bottom: 18px;
+}
+
+.mission-card h3,
+.vision-card h3 {
+  color: #17372e;
+  font-size: 25px;
+  margin: 0 0 18px;
+}
+
+.mission-card p,
+.vision-card p {
+  color: #65736d;
+  font-size: 15px;
+  line-height: 1.85;
+  margin: 0;
+}
+
+@media (max-width: 700px) {
+  .mission-vision-section {
+    padding: 65px 18px;
+  }
+
+  .mission-vision-grid {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+
+  .mission-card,
+  .vision-card {
+    padding: 28px 24px;
+  }
+}
