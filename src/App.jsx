@@ -269,7 +269,42 @@ export default function App() {
         <div className="tour-grid">{t.tours.map((tour,i)=><article className="tour-card" key={tour[0]}><div className="tour-image"><img src={tour[3]} alt={tour[0]}/><span className="tour-number">0{i+1}</span></div><div className="tour-info"><div className="tour-meta"><MapPin size={13}/>{tour[2]}</div><h3>{tour[0]}</h3><p>{tour[1]}</p><a href={wa(tourMessage(tour[0]))} target="_blank" rel="noreferrer">{t.more} <ArrowRight size={15}/></a></div></article>)}</div>
       </section>
 
-      <section className="about section" id="nosotros">
+            <section className="reviews-section" id="opiniones">
+        <div className="reviews-heading">
+          <div className="eyebrow dark"><span/> OPINIONES REALES</div>
+          <h2>Lo que dicen nuestros viajeros</h2>
+          <p>Experiencias compartidas por quienes descubrieron Panamá con Ricky Trip.</p>
+          <div className="reviews-summary">
+            <strong>4.9/5</strong>
+            <span>★★★★★</span>
+            <small>Reseñas de nuestros viajeros</small>
+          </div>
+        </div>
+
+        <div className="reviews-marquee">
+          <div className="reviews-track">
+            {[
+              {name:'Melany Michelle',stars:5,date:'Hace 2 semanas',text:'Ricky Trip lo mejor para tus trips con tu familia o amistades 100% recomendados 💯. Súper chévere el tour por la bahía de Panamá. El joven es muy atento, pendiente de que todo esté bien. Nos dio recomendaciones para comer luego que salimos. A mis amigas y a mí nos encantó todo. ¡Ya queremos volver! 😂'},
+              {name:'Junio Velasquez',stars:5,date:'Hace 1 semana',text:'Valoración de 5 estrellas. Destacó la duración del City Tour y la facilidad del proceso de reserva y comunicación.'},
+              {name:'Alexa Acevedo Zambrana',stars:5,date:'Hace 2 semanas',text:'Valoración de 5 estrellas. Destacó un recorrido de 4 horas o más y un proceso de reserva fácil.'},
+              {name:'Clear Choice Contracting LLC',stars:5,date:'Hace 1 semana',text:'Ricky fue un guía excelente; lo tenía todo planeado con antelación y fue muy puntual. Sus recomendaciones fueron magníficas y se adaptó a los cambios sin problema. Sin duda lo recomendaré.'},
+              {name:'Karem Ramírez Pinto',stars:5,date:'Hace 1 semana',text:'Pasamos un lindo día gracias a Ricky. Su servicio fue impecable y se preocupó minuto a minuto en que nuestra experiencia fuera la mejor. ¡Gracias por todo!'},
+              {name:'David Zeledon',stars:5,date:'Hace 3 semanas',text:'Esta es la mejor tour operadora que pueden escoger. Estuvimos 7 días en Panamá y nos consiguió absolutamente todo: viajes a la playa, tour en la ciudad y todo lo que te imagines. Lo mejor son los precios. Un sólido 10 de 10 👑.'},
+              {name:'Diego Jose Rodríguez',stars:5,date:'Hace 1 mes',text:'Buena experiencia.'},
+              {name:'Nelly Rodríguez López',stars:4,date:'Hace 1 mes',text:'Bonita experiencia.'},
+              {name:'Tatik VZR',stars:5,date:'Hace 1 mes',text:'Una experiencia maravillosa e inolvidable con Ricky Trips. Su amabilidad, puntualidad, disposición y calidez humana hicieron que nuestro recorrido fuera mucho más que un simple tour. Nos llevamos fotografías hermosas y recuerdos maravillosos. ¡Los recomendamos con los ojos cerrados! Gabo y Maga, Bucaramanga, Colombia.'},
+              {name:'José Bonilla',stars:5,date:'Hace 1 mes',text:'Muy bonita la experiencia en los tours. Sobrepasó las expectativas. Muy profesionales.'}
+            ].flatMap(review => [review, review]).map((review,i)=>(
+              <article className="review-card" key={`${review.name}-${i}`}>
+                <div className="review-stars">{'★'.repeat(review.stars)}</div>
+                <h3>{review.name}</h3>
+                <small>{review.date} · Google</small>
+                <p>{review.text}</p>
+              </article>
+            ))}
+          </div>
+        </div>
+      </section><section className="about section" id="nosotros">
         <div className="about-image"><img src="https://images.unsplash.com/photo-1516026672322-bc52d61a55d5?auto=format&fit=crop&w=1200&q=85" alt="Naturaleza tropical"/><div className="image-caption"><Camera size={17}/> PANAMÁ, PARA DESCUBRIR</div></div>
         <div className="about-copy"><div className="eyebrow"><span/>{t.whyKicker}</div><h2>{t.whyTitle}</h2><p className="about-intro">{t.about}</p><div className="reasons">{t.reasons.map((r,i)=><div className="reason" key={r[0]}><span className="reason-icon">{[<MessageCircle/>,<Compass/>,<ShieldCheck/>][i]}</span><div><h3>{r[0]}</h3><p>{r[1]}</p></div></div>)}</div></div>
       </section>
