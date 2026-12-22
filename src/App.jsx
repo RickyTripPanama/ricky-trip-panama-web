@@ -77,6 +77,23 @@ const copy = {
 secretTitle: 'Tenemos una sorpresa para ti… ¿Te atreves a descubrirla?',
 secretText: 'Si permaneces más de un día en Panamá y reservas nuestro City Tour u otra experiencia adicional, podrás recibir una cortesía exclusiva: te llevaremos a conocer un lugar especial que no forma parte de tu itinerario. El destino será una sorpresa. Nosotros ponemos el traslado; tus consumos, entradas y gastos personales corren por tu cuenta.',
 secretButton: 'Pregunta por tu cortesía secreta',
+
+storyKicker: 'NUESTRAS RAÍCES',
+storyTitle: 'La historia de Ricky Trip',
+storySubtitle: 'Una historia de esfuerzo, fe y resiliencia.',
+storyParagraphs: [
+  'Ricky Trip Panamá no nació en el momento más fácil de mi vida. Nació precisamente cuando muchas puertas parecían cerrarse, cuando las dificultades económicas y personales me hicieron detenerme y buscar una nueva oportunidad.',
+  'En medio de aquella situación, decidí tomar lo poco que tenía: mi experiencia, mis conocimientos, mi capacidad de tratar a las personas y, sobre todo, las ganas de salir adelante.',
+  'Siempre he creído que, sin importar las circunstancias que estemos atravesando, nunca debemos perder la capacidad de tratar bien a los demás. La amabilidad, el respeto y la atención humana no dependen de cuánto tengamos, sino de quiénes somos.',
+  'Así comenzó Ricky Trip Panamá: con resiliencia, fe en Dios y la determinación de aprovechar los dones que Él me había dado para construir algo propio.',
+  'Lo que inicialmente fue una oportunidad para volver a levantarme terminó convirtiéndose en mucho más que un emprendimiento. Se convirtió en mi propósito, en una razón para seguir adelante y en un proyecto que transformó mi vida.',
+  'Hoy, cada viajero que confía en nosotros, cada sonrisa, cada experiencia y cada recomendación representan mucho más que una reserva. Son parte de una historia que continúa escribiéndose.',
+  'No somos solamente una empresa que muestra Panamá. Somos un sueño que nació de la resiliencia y que hoy quiere compartir lo mejor de nuestra tierra con el mundo.',
+  'Gracias por formar parte de esta historia.'
+],
+storyFounder: 'Fundador y CEO de Ricky Trip Panamá',
+storyQuote: 'Dios puede convertir los momentos más difíciles en el comienzo de algo extraordinario.',
+
 faqTitle: 'Preguntas frecuentes',
 faqSubtitle: 'Queremos que disfrutes Panamá desde el primer momento. Aquí respondemos algunas de las dudas más comunes.',
 faqs: [
@@ -176,7 +193,26 @@ faqContact: '¿Tienes otra pregunta? Escríbenos'
 secretTitle: 'We have a surprise for you… Are you ready to discover it?',
 secretText: 'If you stay in Panama for more than one day and book our City Tour or another additional experience, you may receive an exclusive courtesy: we will take you to discover a special place that is not part of your itinerary. The destination will remain a surprise. We provide the transportation; your purchases, admission fees, meals and personal expenses are at your own cost.',
 
+
 secretButton: 'Ask about your secret surprise',
+
+storyKicker: 'OUR ROOTS',
+storyTitle: 'The Story of Ricky Trip',
+storySubtitle: 'A story of hard work, faith and resilience.',
+storyParagraphs: [
+  'Ricky Trip Panama was not born during the easiest moment of my life. It began precisely when many doors seemed to be closing, when financial and personal challenges made me stop and look for a new opportunity.',
+  'In the middle of that situation, I decided to use what little I had: my experience, my knowledge, my ability to connect with people and, above all, my determination to move forward.',
+  'I have always believed that, regardless of the circumstances we face, we should never lose the ability to treat others well. Kindness, respect and genuine care do not depend on how much we have, but on who we are.',
+  'That is how Ricky Trip Panama began: with resilience, faith in God and the determination to use the gifts He had given me to build something of my own.',
+  'What initially was an opportunity to get back on my feet became much more than a business. It became my purpose, a reason to keep moving forward and a project that transformed my life.',
+  'Today, every traveler who trusts us, every smile, every experience and every recommendation represents much more than a booking. They are part of a story that continues to unfold.',
+  'We are not simply a company that shows people Panama. We are a dream born from resilience, and today we want to share the best of our homeland with the world.',
+  'Thank you for being part of this story.'
+],
+storyFounder: 'Founder and CEO of Ricky Trip Panama',
+storyQuote: 'God can turn the most difficult moments into the beginning of something extraordinary.',
+
+
 faqTitle: 'Frequently Asked Questions',
 faqSubtitle: 'We want you to enjoy Panama from the very beginning. Here are answers to some of our most common questions.',
 faqs: [
@@ -276,7 +312,25 @@ faqContact: 'Have another question? Contact us'
 secretTitle: 'Temos uma surpresa para você… Está pronto para descobrir?',
 secretText: 'Se você permanecer mais de um dia no Panamá e reservar nosso City Tour ou outra experiência adicional, poderá receber uma cortesia exclusiva: levaremos você para conhecer um lugar especial que não faz parte do seu roteiro. O destino continuará sendo uma surpresa. Nós oferecemos o transporte; suas compras, entradas, refeições e despesas pessoais ficam por sua conta.',
 
+
 secretButton: 'Pergunte sobre sua surpresa secreta',
+
+storyKicker: 'NOSSAS RAÍZES',
+storyTitle: 'A história da Ricky Trip',
+storySubtitle: 'Uma história de esforço, fé e resiliência.',
+storyParagraphs: [
+  'A Ricky Trip Panamá não nasceu no momento mais fácil da minha vida. Ela começou justamente quando muitas portas pareciam se fechar, quando as dificuldades financeiras e pessoais me fizeram parar e buscar uma nova oportunidade.',
+  'Em meio àquela situação, decidi aproveitar o pouco que tinha: minha experiência, meus conhecimentos, minha capacidade de lidar com as pessoas e, acima de tudo, a vontade de seguir em frente.',
+  'Sempre acreditei que, independentemente das circunstâncias que enfrentamos, nunca devemos perder a capacidade de tratar bem os outros. A gentileza, o respeito e a atenção humana não dependem do quanto temos, mas de quem somos.',
+  'Assim começou a Ricky Trip Panamá: com resiliência, fé em Deus e a determinação de aproveitar os dons que Ele me deu para construir algo próprio.',
+  'O que inicialmente foi uma oportunidade para me reerguer acabou se tornando muito mais do que um empreendimento. Tornou-se meu propósito, uma razão para continuar e um projeto que transformou minha vida.',
+  'Hoje, cada viajante que confia em nós, cada sorriso, cada experiência e cada recomendação representam muito mais do que uma reserva. São parte de uma história que continua sendo escrita.',
+  'Não somos apenas uma empresa que mostra o Panamá. Somos um sonho que nasceu da resiliência e que hoje deseja compartilhar o melhor da nossa terra com o mundo.',
+  'Obrigado por fazer parte desta história.'
+],
+storyFounder: 'Fundador e CEO da Ricky Trip Panamá',
+storyQuote: 'Deus pode transformar os momentos mais difíceis no começo de algo extraordinário.',
+
 faqTitle: 'Perguntas frequentes',
 faqSubtitle: 'Queremos que você aproveite o Panamá desde o primeiro momento. Aqui respondemos algumas das dúvidas mais comuns.',
 faqs: [
@@ -390,9 +444,35 @@ export default function App() {
       </section><section className="about section" id="nosotros">
         <div className="about-image"><img src="https://images.unsplash.com/photo-1516026672322-bc52d61a55d5?auto=format&fit=crop&w=1200&q=85" alt="Naturaleza tropical"/><div className="image-caption"><Camera size={17}/> PANAMÁ, PARA DESCUBRIR</div></div>
         <div className="about-copy"><div className="eyebrow"><span/>{t.whyKicker}</div><h2>{t.whyTitle}</h2><p className="about-intro">{t.about}</p><div className="reasons">{t.reasons.map((r,i)=><div className="reason" key={r[0]}><span className="reason-icon">{[<MessageCircle/>,<Compass/>,<ShieldCheck/>][i]}</span><div><h3>{r[0]}</h3><p>{r[1]}</p></div></div>)}</div></div>
-      </section>
       
+      </section>
+
+      
+            <section className="story-section" id="historia">
+        <div className="story-image">
+          <img
+            src="https://images.unsplash.com/photo-1534430480872-3498386e7856?auto=format&fit=crop&w=1400&q=85"
+            alt={t.storyTitle}
+          />
+        </div>
+        <div className="story-content">
+          <div className="eyebrow">
+            <span/> {t.storyKicker}
+          </div>
+          <h2>{t.storyTitle}</h2>
+          <h3>{t.storySubtitle}</h3>
+          {t.storyParagraphs.map((paragraph, i) => (
+            <p key={i}>{paragraph}</p>
+          ))}
+          <div className="story-signature">
+            <strong>Ricardo Santamaría</strong>
+            <span>{t.storyFounder}</span>
+          </div>
+          <p className="story-quote">{t.storyQuote}</p>
+        </div>
+      </section>
       <section className="faq-section" id="preguntas">
+
         <div className="faq-inner">
           <div className="eyebrow">
             <span/> FAQ
