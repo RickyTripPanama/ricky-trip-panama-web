@@ -206,3 +206,50 @@
     gap: 14px;
   }
 }
+/* CORTESÍA SECRETA RICKY TRIP */
+.secret-section {
+  padding: 85px 24px;
+  background: linear-gradient(135deg, #102c25, #071b17);
+  color: #fff;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.secret-content {
+  max-width: 780px;
+  margin: 0 auto;
+}
+
+.secret-section .eyebrow {
+  justify-content: center;
+  color: #d7b56d;
+  letter-spacing: 3px;
+}
+
+.secret-icon {
+  font-size: 48px;
+  color: #d7b56d;
+  margin: 22px 0;
+}
+
+.secret-section h2 {
+  color: #e5c783;
+  font-size: clamp(30px, 5vw, 48px);
+  line-height: 1.15;
+  margin-bottom: 22px;
+}
+
+.secret-section p {
+  color: #e2e8e4;
+  font-size: 16px;
+  line-height: 1.8;
+  margin-bottom: 30px;
+}
+
+.secret-section .btn {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+}
