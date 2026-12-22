@@ -402,16 +402,25 @@ export default function App() {
           <div className="hero-note"><span className="note-line"/> {t.tag}</div>
         </div>
         <div className="hero-collage">
-          <div className="photo photo-sea">
-  <img src="https://images.unsplash.com/photo-1519046904884-53103b34b206?auto=format&fit=crop&w=1200&q=90" alt="Cinta Costera de Panamá"/>
+        <div className="photo photo-sea">
+  <img
+    src="https://commons.wikimedia.org/wiki/Special:FilePath/Cinta_Costera_de_Panam%C3%A1.jpg"
+    alt="Cinta Costera de Panamá"
+  />
 </div>
 
 <div className="photo photo-city">
-  <img src="https://images.unsplash.com/photo-1577083552431-6e5fd01aa342?auto=format&fit=crop&w=900&q=85" alt="Causeway de Amador"/>
+  <img
+    src="https://commons.wikimedia.org/wiki/Special:FilePath/Causeway_de_Amador.jpg"
+    alt="Causeway de Amador, Panamá"
+  />
 </div>
 
 <div className="photo photo-green">
-  <img src="https://images.unsplash.com/photo-1555993539-1732b0258235?auto=format&fit=crop&w=900&q=85" alt="Casco Antiguo de Panamá"/>
+  <img
+    src="https://commons.wikimedia.org/wiki/Special:FilePath/Casco_Viejo,_Panama_City,_Panama.jpg"
+    alt="Casco Antiguo de Panamá"
+  />
 </div>
           <div className="collage-stamp"><Compass size={22}/><span>RICKY TRIP<br/><small>PANAMÁ</small></span></div>
         </div>
