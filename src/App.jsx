@@ -201,7 +201,7 @@ faqs: [
   ['What if I cannot find my question here?', 'Feel free to contact us. Our team is ready to guide you and help plan your visit to Panama.']
 ],
 faqContact: 'Have another question? Contact us'
-
+  },
   pt: {
     nav: ['Início', 'Experiências', 'Sobre nós', 'Contato'],
     eyebrow: 'DESCUBRA · CONECTE-SE · APROVEITE',
