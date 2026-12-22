@@ -288,12 +288,13 @@ export default function App() {
   </div>
 </div>
 
-<div className="footer-links">
-  <a href="#experiencias">{t.nav[1]}</a>
-  <a href="#nosotros">{t.nav[2]}</a>
-  <a href="https://www.instagram.com/rickytrip507/" target="_blank" rel="noreferrer">
-    <Instagram size={16}/> Instagram
-  </a>
+<a href="https://www.instagram.com/rickytrippanama/" target="_blank" rel="noreferrer">
+  <Instagram size={16}/> Instagram
+</a>
+
+<a href="https://www.tiktok.com/@rickytrip507" target="_blank" rel="noreferrer">
+  TikTok
+</a>
   <a href={wa(t.contact)} target="_blank" rel="noreferrer">
     <MessageCircle size={16}/> WhatsApp
   </a>
