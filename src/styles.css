@@ -82,3 +82,9 @@
 .brand {
   text-decoration: none;
 }
+.footer-logo {
+  width: 130px;
+  height: 65px;
+  object-fit: contain;
+  display: block;
+}
