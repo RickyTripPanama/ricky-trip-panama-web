@@ -230,9 +230,12 @@ export default function App() {
   return <div>
     <header className="header">
       <a className="brand" href="#inicio" aria-label="Ricky Trip Panamá inicio">
-        <span className="brand-mark"><Waves size={23}/><Mountain size={21}/></span>
-        <span>RICKY <b>TRIP</b><small>PANAMÁ</small></span>
-      </a>
+  <img
+    src="/images/logo-ricky-trip.png"
+    alt="Ricky Trip Panamá"
+    className="brand-logo"
+  />
+</a>
       <nav className={menuOpen ? 'nav open' : 'nav'}>
         {t.nav.map((n,i)=><a key={n} href={['#inicio','#experiencias','#nosotros','#contacto'][i]} onClick={()=>setMenuOpen(false)}>{n}</a>)}
       </nav>
