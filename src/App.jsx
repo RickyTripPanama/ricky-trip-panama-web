@@ -14,11 +14,61 @@ const copy = {
     sectionTitle: 'Encuentra tu forma de descubrir Panamá',
     sectionText: 'Desde el Caribe hasta la ciudad, cada recorrido tiene algo especial. Cuéntanos qué te gustaría vivir y te ayudamos a organizarlo.',
     tours: [
-      ['San Blas', 'Islas de arena blanca y mar turquesa en el Caribe panameño.', 'Caribe · Día completo', 'https://images.unsplash.com/photo-1500375592092-40eb2168fd21?auto=format&fit=crop&w=1000&q=85'],
-      ['City Tour Panamá', 'Historia, arquitectura, cultura y las vistas de una ciudad única.', 'Ciudad · Medio día', 'https://images.unsplash.com/photo-1583531352515-8884af319dc1?auto=format&fit=crop&w=1000&q=85'],
-      ['Monkey Island', 'Una aventura en el Lago Gatún, rodeada de naturaleza y vida silvestre.', 'Canal de Panamá · Naturaleza', 'https://images.unsplash.com/photo-1516026672322-bc52d61a55d5?auto=format&fit=crop&w=1000&q=85'],
-      ['Valle de Antón', 'Montañas, cascadas y paisajes para respirar aire puro.', 'Naturaleza · Excursión', 'https://images.unsplash.com/photo-1448375240586-882707db888b?auto=format&fit=crop&w=1000&q=85']
-    ],
+  [
+    "San Blas – Guna Yala",
+    "Descubre las paradisíacas islas de San Blas, sus playas de arena blanca y aguas cristalinas. Incluye transporte 4x4, lancha, 2 islas, piscina natural y almuerzo caribeño.",
+    "$150 por persona | Oferta $135 al combinar con City Tour",
+    "https://images.unsplash.com/photo-1500375592092-40eb2168fd21"
+  ],
+  [
+    "Isla Mamey y Portobelo",
+    "Disfruta de Isla Mamey, Portobelo, Túnel del Amor y piscinas naturales. Incluye transporte, lancha, almuerzo caribeño, entradas y actividades acuáticas.",
+    "$120 por persona | 8:00 a.m. – 4:00 p.m.",
+    "https://images.unsplash.com/photo-1507525428034-b723cf961d3e"
+  ],
+  [
+    "Costa Arriba y Venas Azules",
+    "Visita Portobelo, Playa Huertas, Venas Azules y Playa Blanca. Incluye transporte desde Ciudad de Panamá, lancha, entradas y almuerzo caribeño.",
+    "$110 por persona",
+    "https://images.unsplash.com/photo-1518509562904-e7ef99cdcc86"
+  ],
+  [
+    "City Tour Panamá",
+    "Conoce la Ciudad Moderna, Casco Antiguo, Calzada de Amador, Mi Pueblito, Centro de Artesanías, Albrook Mall y el Canal de Panamá.",
+    "$45 por persona | 5 a 6 horas. Entrada al Centro de Visitantes del Canal no incluida.",
+    "https://images.unsplash.com/photo-1519608487953-e999c86e7455"
+  ],
+  [
+    "Monkey Island – Isla de los Monos",
+    "Navega por el Lago Gatún y visita la Isla de los Monos para observarlos en su hábitat natural, en la cuenca del Canal de Panamá.",
+    "$50 por persona",
+    "https://images.unsplash.com/photo-1540573133985-87b6da6d54a9"
+  ],
+  [
+    "Valle de Antón",
+    "Explora montañas, cascadas, atractivos naturales y sitios turísticos del Valle de Antón.",
+    "Transporte: $160 por vehículo hasta 4 pasajeros. Guía: $40. Entradas y actividades adicionales aparte.",
+    "https://images.unsplash.com/photo-1470770841072-f978cf4d019e"
+  ],
+  [
+    "Skyline Boat – Catamarán",
+    "Vive una experiencia nocturna en la Bahía de Panamá con música, Open Bar y vistas espectaculares del skyline.",
+    "$58 por persona + impuestos. Traslado opcional: $20 por vehículo hasta 4 pasajeros.",
+    "https://images.unsplash.com/photo-1544551763-46a013bb70d5"
+  ],
+  [
+    "Traslados al Aeropuerto",
+    "Transporte entre el Aeropuerto Internacional de Tocumen y tu hotel, con comodidad y puntualidad.",
+    "1 pasajero: $35 | 2 a 4 pasajeros: $50 en total | Cada pasajero adicional después de 4: $10.",
+    "https://images.unsplash.com/photo-1436491865332-7a61a109cc05"
+  ],
+  [
+    "Zona Libre de Colón",
+    "Te buscamos en tu hotel, te llevamos a la Zona Libre de Colón para realizar tus compras y luego regresamos contigo.",
+    "1 persona: $60 | 2 personas: $120 | 3 personas: $140 | 4 personas: $160. Horario: 8:00 a.m. – 4:00 p.m.",
+    "https://images.unsplash.com/photo-1441986300917-64674bd600d8"
+  ]
+],
     more: 'Conocer experiencia', whyKicker: 'VIAJA CON CONFIANZA', whyTitle: 'Tu viaje, bien acompañado.',
     reasons: [['Atención cercana', 'Te orientamos antes y durante tu experiencia.'], ['Planes a tu medida', 'Opciones para parejas, familias y grupos.'], ['Conocimiento local', 'Descubre lugares y detalles que hacen especial a Panamá.']],
     ctaTitle: '¿Listo para descubrir Panamá?', ctaText: 'Cuéntanos qué tienes en mente. Te ayudamos a encontrar la experiencia ideal.',
@@ -36,11 +86,61 @@ const copy = {
     sectionTitle: 'Find your way to discover Panama',
     sectionText: 'From the Caribbean to the city, every journey has something special. Tell us what you would love to experience and we will help plan it.',
     tours: [
-      ['San Blas', 'White-sand islands and turquoise waters in the Panamanian Caribbean.', 'Caribbean · Full day', 'https://images.unsplash.com/photo-1500375592092-40eb2168fd21?auto=format&fit=crop&w=1000&q=85'],
-      ['Panama City Tour', 'History, architecture, culture and unforgettable city views.', 'City · Half day', 'https://images.unsplash.com/photo-1583531352515-8884af319dc1?auto=format&fit=crop&w=1000&q=85'],
-      ['Monkey Island', 'An adventure on Gatun Lake, surrounded by nature and wildlife.', 'Panama Canal · Nature', 'https://images.unsplash.com/photo-1516026672322-bc52d61a55d5?auto=format&fit=crop&w=1000&q=85'],
-      ['El Valle de Antón', 'Mountains, waterfalls and beautiful landscapes to enjoy.', 'Nature · Day trip', 'https://images.unsplash.com/photo-1448375240586-882707db888b?auto=format&fit=crop&w=1000&q=85']
-    ],
+  [
+    "San Blas – Guna Yala",
+    "Discover the paradise islands of San Blas, with white sandy beaches and crystal-clear waters. Includes 4x4 transportation, boat ride, two islands, natural pool and Caribbean lunch.",
+    "$150 per person | Special $135 when combined with City Tour",
+    "https://images.unsplash.com/photo-1500375592092-40eb2168fd21"
+  ],
+  [
+    "Isla Mamey and Portobelo",
+    "Enjoy Isla Mamey, Portobelo, the Tunnel of Love and natural pools. Includes transportation, boat ride, Caribbean lunch, entrance fees and water activities.",
+    "$120 per person | 8:00 AM – 4:00 PM",
+    "https://images.unsplash.com/photo-1507525428034-b723cf961d3e"
+  ],
+  [
+    "Costa Arriba and Blue Veins",
+    "Visit Portobelo, Playa Huertas, Blue Veins and Playa Blanca. Includes transportation from Panama City, boat ride, entrance fees and Caribbean lunch.",
+    "$110 per person",
+    "https://images.unsplash.com/photo-1518509562904-e7ef99cdcc86"
+  ],
+  [
+    "Panama City Tour",
+    "Explore Modern Panama City, Casco Antiguo, Amador Causeway, Mi Pueblito, the Handicrafts Center, Albrook Mall and the Panama Canal.",
+    "$45 per person | 5–6 hours. Panama Canal Visitor Center admission not included.",
+    "https://images.unsplash.com/photo-1519608487953-e999c86e7455"
+  ],
+  [
+    "Monkey Island",
+    "Cruise across Gatun Lake and visit Monkey Island to observe monkeys in their natural habitat within the Panama Canal watershed.",
+    "$50 per person",
+    "https://images.unsplash.com/photo-1540573133985-87b6da6d54a9"
+  ],
+  [
+    "Anton Valley",
+    "Explore mountains, waterfalls, natural attractions and beautiful places in Anton Valley.",
+    "Transportation: $160 per vehicle, up to 4 passengers. Guide: $40. Entrance fees and extra activities not included.",
+    "https://images.unsplash.com/photo-1470770841072-f978cf4d019e"
+  ],
+  [
+    "Skyline Boat – Catamaran",
+    "Enjoy a nighttime experience in Panama Bay with music, Open Bar and spectacular views of the city skyline.",
+    "$58 per person + taxes. Optional transfer: $20 per vehicle, up to 4 passengers.",
+    "https://images.unsplash.com/photo-1544551763-46a013bb70d5"
+  ],
+  [
+    "Airport Transfers",
+    "Comfortable and reliable transportation between Tocumen International Airport and your hotel.",
+    "1 passenger: $35 | 2–4 passengers: $50 total | Each additional passenger after 4: $10.",
+    "https://images.unsplash.com/photo-1436491865332-7a61a109cc05"
+  ],
+  [
+    "Colon Free Zone",
+    "Hotel pickup, transportation to Colon Free Zone for shopping, and return to your hotel.",
+    "1 person: $60 | 2 people: $120 | 3 people: $140 | 4 people: $160. Schedule: 8:00 AM – 4:00 PM.",
+    "https://images.unsplash.com/photo-1441986300917-64674bd600d8"
+  ]
+],
     more: 'Discover experience', whyKicker: 'TRAVEL WITH CONFIDENCE', whyTitle: 'Your journey, thoughtfully guided.',
     reasons: [['Personal attention', 'We guide you before and throughout your experience.'], ['Plans made for you', 'Options for couples, families and groups.'], ['Local knowledge', 'Discover the places and details that make Panama special.']],
     ctaTitle: 'Ready to discover Panama?', ctaText: 'Tell us what you have in mind. We will help you find the right experience.',
@@ -58,11 +158,61 @@ const copy = {
     sectionTitle: 'Encontre sua maneira de descobrir o Panamá',
     sectionText: 'Do Caribe à cidade, cada passeio tem algo especial. Conte o que gostaria de viver e ajudaremos a organizar.',
     tours: [
-      ['San Blas', 'Ilhas de areia branca e mar turquesa no Caribe panamenho.', 'Caribe · Dia inteiro', 'https://images.unsplash.com/photo-1500375592092-40eb2168fd21?auto=format&fit=crop&w=1000&q=85'],
-      ['City Tour Panamá', 'História, arquitetura, cultura e vistas de uma cidade única.', 'Cidade · Meio dia', 'https://images.unsplash.com/photo-1583531352515-8884af319dc1?auto=format&fit=crop&w=1000&q=85'],
-      ['Monkey Island', 'Uma aventura no Lago Gatún, cercada de natureza e vida selvagem.', 'Canal do Panamá · Natureza', 'https://images.unsplash.com/photo-1516026672322-bc52d61a55d5?auto=format&fit=crop&w=1000&q=85'],
-      ['Valle de Antón', 'Montanhas, cachoeiras e paisagens para respirar ar puro.', 'Natureza · Passeio', 'https://images.unsplash.com/photo-1448375240586-882707db888b?auto=format&fit=crop&w=1000&q=85']
-    ],
+  [
+    "San Blas – Guna Yala",
+    "Descubra as paradisíacas ilhas de San Blas, com praias de areia branca e águas cristalinas. Inclui transporte 4x4, passeio de barco, duas ilhas, piscina natural e almoço caribenho.",
+    "$150 por pessoa | Oferta de $135 junto com City Tour",
+    "https://images.unsplash.com/photo-1500375592092-40eb2168fd21"
+  ],
+  [
+    "Ilha Mamey e Portobelo",
+    "Conheça a Ilha Mamey, Portobelo, o Túnel do Amor e piscinas naturais. Inclui transporte, passeio de barco, almoço caribenho, entradas e atividades aquáticas.",
+    "$120 por pessoa | 8h às 16h",
+    "https://images.unsplash.com/photo-1507525428034-b723cf961d3e"
+  ],
+  [
+    "Costa Arriba e Venas Azules",
+    "Visite Portobelo, Playa Huertas, Venas Azules e Playa Blanca. Inclui transporte, passeio de barco, entradas e almoço caribenho.",
+    "$110 por pessoa",
+    "https://images.unsplash.com/photo-1518509562904-e7ef99cdcc86"
+  ],
+  [
+    "City Tour Panamá",
+    "Conheça a Cidade Moderna, Casco Antiguo, Calçada de Amador, Mi Pueblito, Centro de Artesanato, Albrook Mall e o Canal do Panamá.",
+    "$45 por pessoa | 5 a 6 horas. Entrada ao Centro de Visitantes do Canal não incluída.",
+    "https://images.unsplash.com/photo-1519608487953-e999c86e7455"
+  ],
+  [
+    "Monkey Island – Ilha dos Macacos",
+    "Navegue pelo Lago Gatún e visite a Ilha dos Macacos para observá-los em seu habitat natural, na bacia do Canal do Panamá.",
+    "$50 por pessoa",
+    "https://images.unsplash.com/photo-1540573133985-87b6da6d54a9"
+  ],
+  [
+    "Vale de Antón",
+    "Explore montanhas, cachoeiras e atrações naturais do Vale de Antón.",
+    "Transporte: $160 por veículo, até 4 passageiros. Guia: $40. Entradas e atividades extras não incluídas.",
+    "https://images.unsplash.com/photo-1470770841072-f978cf4d019e"
+  ],
+  [
+    "Skyline Boat – Catamarã",
+    "Viva uma experiência noturna na Baía do Panamá com música, Open Bar e vistas incríveis do horizonte da cidade.",
+    "$58 por pessoa + impostos. Transporte opcional: $20 por veículo, até 4 passageiros.",
+    "https://images.unsplash.com/photo-1544551763-46a013bb70d5"
+  ],
+  [
+    "Traslados para o Aeroporto",
+    "Transporte confortável entre o Aeroporto Internacional de Tocumen e seu hotel.",
+    "1 passageiro: $35 | 2 a 4 passageiros: $50 no total | Cada passageiro adicional após 4: $10.",
+    "https://images.unsplash.com/photo-1436491865332-7a61a109cc05"
+  ],
+  [
+    "Zona Livre de Colón",
+    "Buscamos você no hotel, levamos até a Zona Livre de Colón para suas compras e depois retornamos ao hotel.",
+    "1 pessoa: $60 | 2 pessoas: $120 | 3 pessoas: $140 | 4 pessoas: $160. Horário: 8h às 16h.",
+    "https://images.unsplash.com/photo-1441986300917-64674bd600d8"
+  ]
+],
     more: 'Conhecer experiência', whyKicker: 'VIAJE COM CONFIANÇA', whyTitle: 'Sua viagem, bem acompanhada.',
     reasons: [['Atenção personalizada', 'Orientamos você antes e durante sua experiência.'], ['Planos sob medida', 'Opções para casais, famílias e grupos.'], ['Conhecimento local', 'Descubra lugares e detalhes que tornam o Panamá especial.']],
     ctaTitle: 'Pronto para descobrir o Panamá?', ctaText: 'Conte o que você tem em mente. Ajudaremos a encontrar a experiência ideal.',
