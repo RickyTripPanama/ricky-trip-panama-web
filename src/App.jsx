@@ -30,7 +30,7 @@ const copy = {
     "Costa Arriba y Venas Azules",
     "Visita Portobelo, Playa Huertas, Venas Azules y Playa Blanca. Incluye transporte desde Ciudad de Panamá, lancha, entradas y almuerzo caribeño.",
     "$110 por persona",
-    "https://share.google/UPUX5PsdtfCisfFE7"
+    "/images/20261119_100508.jpg"
   ],
   [
     "City Tour Panamá",
