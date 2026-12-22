@@ -253,3 +253,111 @@
   align-items: center;
   gap: 10px;
 }
+/* PREGUNTAS FRECUENTES - RICKY TRIP */
+.faq-section {
+  padding: 85px 24px;
+  background: #f7f6f1;
+  color: #17372e;
+}
+
+.faq-inner {
+  max-width: 850px;
+  margin: 0 auto;
+}
+
+.faq-section .eyebrow {
+  color: #a88745;
+  letter-spacing: 3px;
+}
+
+.faq-section h2 {
+  font-size: clamp(32px, 5vw, 46px);
+  line-height: 1.15;
+  margin: 15px 0;
+  color: #17372e;
+}
+
+.faq-subtitle {
+  color: #65736d;
+  line-height: 1.7;
+  margin-bottom: 35px;
+}
+
+.faq-list {
+  display: grid;
+  gap: 12px;
+  margin-bottom: 32px;
+}
+
+.faq-item {
+  background: #fff;
+  border: 1px solid #e8e4d9;
+  border-radius: 12px;
+  padding: 0 20px;
+  transition: border-color .25s ease;
+}
+
+.faq-item[open] {
+  border-color: #c4a45e;
+}
+
+.faq-item summary {
+  list-style: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  padding: 19px 0;
+  font-weight: 600;
+  color: #17372e;
+  line-height: 1.5;
+}
+
+.faq-item summary::-webkit-details-marker {
+  display: none;
+}
+
+.faq-plus {
+  color: #b08c48;
+  font-size: 25px;
+  flex-shrink: 0;
+  transition: transform .25s ease;
+}
+
+.faq-item[open] .faq-plus {
+  transform: rotate(45deg);
+}
+
+.faq-item p {
+  color: #68756f;
+  font-size: 15px;
+  line-height: 1.75;
+  padding: 0 0 20px;
+  margin: 0;
+}
+
+.faq-section .btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+
+@media (max-width: 600px) {
+  .faq-section {
+    padding: 65px 18px;
+  }
+
+  .faq-item {
+    padding: 0 16px;
+  }
+
+  .faq-item summary {
+    font-size: 14px;
+  }
+
+  .faq-item p {
+    font-size: 14px;
+  }
+}
