@@ -18,13 +18,13 @@ const copy = {
     "San Blas – Guna Yala",
     "Descubre las paradisíacas islas de San Blas, sus playas de arena blanca y aguas cristalinas. Incluye transporte 4x4, lancha, 2 islas, piscina natural y almuerzo caribeño.",
     "$150 por persona | Oferta $135 al combinar con City Tour",
-    "https://images.unsplash.com/photo-1500375592092-40eb2168fd21"
+    "https://commons.wikimedia.org/wiki/Special:FilePath/Isla_en_Guna_Yala.jpg"
   ],
   [
     "Isla Mamey y Portobelo",
     "Disfruta de Isla Mamey, Portobelo, Túnel del Amor y piscinas naturales. Incluye transporte, lancha, almuerzo caribeño, entradas y actividades acuáticas.",
     "$120 por persona | 8:00 a.m. – 4:00 p.m.",
-    "https://images.unsplash.com/photo-1507525428034-b723cf961d3e"
+    "https://commons.wikimedia.org/wiki/Special:FilePath/Isla_Mamey%2C_Col%C3%B3n.jpg"
   ],
   [
     "Costa Arriba y Venas Azules",
@@ -36,37 +36,37 @@ const copy = {
     "City Tour Panamá",
     "Conoce la Ciudad Moderna, Casco Antiguo, Calzada de Amador, Mi Pueblito, Centro de Artesanías, Albrook Mall y el Canal de Panamá.",
     "$45 por persona | 5 a 6 horas. Entrada al Centro de Visitantes del Canal no incluida.",
-    "https://images.unsplash.com/photo-1519608487953-e999c86e7455"
+    "https://commons.wikimedia.org/wiki/Special:FilePath/Casco_Viejo%2C_Panama_City%2C_Panama.jpg"
   ],
   [
     "Monkey Island – Isla de los Monos",
     "Navega por el Lago Gatún y visita la Isla de los Monos para observarlos en su hábitat natural, en la cuenca del Canal de Panamá.",
     "$50 por persona",
-    "https://images.unsplash.com/photo-1540573133985-87b6da6d54a9"
+    "https://commons.wikimedia.org/wiki/Special:FilePath/Geoffroy%27s_tamarin_%28Saguinus_geoffroyi%29_2.jpg"
   ],
   [
     "Valle de Antón",
     "Explora montañas, cascadas, atractivos naturales y sitios turísticos del Valle de Antón.",
     "Transporte: $160 por vehículo hasta 4 pasajeros. Guía: $40. Entradas y actividades adicionales aparte.",
-    "https://images.unsplash.com/photo-1470770841072-f978cf4d019e"
+    "https://commons.wikimedia.org/wiki/Special:FilePath/Valle_de_Anton%2C_Panama.jpg"
   ],
   [
     "Skyline Boat – Catamarán",
     "Vive una experiencia nocturna en la Bahía de Panamá con música, Open Bar y vistas espectaculares del skyline.",
     "$58 por persona + impuestos. Traslado opcional: $20 por vehículo hasta 4 pasajeros.",
-    "https://images.unsplash.com/photo-1544551763-46a013bb70d5"
+    "https://commons.wikimedia.org/wiki/Special:FilePath/Panama_Skyline.jpg"
   ],
   [
     "Traslados al Aeropuerto",
     "Transporte entre el Aeropuerto Internacional de Tocumen y tu hotel, con comodidad y puntualidad.",
     "1 pasajero: $35 | 2 a 4 pasajeros: $50 en total | Cada pasajero adicional después de 4: $10.",
-    "https://images.unsplash.com/photo-1436491865332-7a61a109cc05"
+    "https://commons.wikimedia.org/wiki/Special:FilePath/Tocumen_Airport.jpg"
   ],
   [
     "Zona Libre de Colón",
     "Te buscamos en tu hotel, te llevamos a la Zona Libre de Colón para realizar tus compras y luego regresamos contigo.",
     "1 persona: $60 | 2 personas: $120 | 3 personas: $140 | 4 personas: $160. Horario: 8:00 a.m. – 4:00 p.m.",
-    "https://images.unsplash.com/photo-1441986300917-64674bd600d8"
+    "https://commons.wikimedia.org/wiki/Special:FilePath/Aerial_view_Col%C3%B3n_Free_Trade_Zone.jpg"
   ]
 ],
     more: 'Conocer experiencia', whyKicker: 'VIAJA CON CONFIANZA', whyTitle: 'Tu viaje, bien acompañado.',
@@ -120,7 +120,7 @@ const copy = {
     "Anton Valley",
     "Explore mountains, waterfalls, natural attractions and beautiful places in Anton Valley.",
     "Transportation: $160 per vehicle, up to 4 passengers. Guide: $40. Entrance fees and extra activities not included.",
-    "https://images.unsplash.com/photo-1470770841072-f978cf4d019e"
+    "https://commons.wikimedia.org/wiki/Special:FilePath/Panama_Skyline.jpg"
   ],
   [
     "Skyline Boat – Catamaran",
