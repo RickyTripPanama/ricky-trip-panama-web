@@ -73,7 +73,10 @@ const copy = {
     reasons: [['Atención cercana', 'Te orientamos antes y durante tu experiencia.'], ['Planes a tu medida', 'Opciones para parejas, familias y grupos.'], ['Conocimiento local', 'Descubre lugares y detalles que hacen especial a Panamá.']],
     ctaTitle: '¿Listo para descubrir Panamá?', ctaText: 'Cuéntanos qué tienes en mente. Te ayudamos a encontrar la experiencia ideal.',
     ctaButton: 'Hablemos por WhatsApp', footer: 'Experiencias que se convierten en recuerdos.', rights: 'Todos los derechos reservados.',
-    about: 'Somos un equipo local apasionado por compartir lo mejor de Panamá a través de experiencias cuidadas, cercanas y memorables.'
+    about: 'Somos un equipo local apasionado por compartir lo mejor de Panamá a través de experiencias cuidadas, cercanas y memorables.',
+secretTitle: 'Tenemos una sorpresa para ti… ¿Te atreves a descubrirla?',
+secretText: 'Si permaneces más de un día en Panamá y reservas nuestro City Tour u otra experiencia adicional, podrás recibir una cortesía exclusiva: te llevaremos a conocer un lugar especial que no forma parte de tu itinerario. El destino será una sorpresa. Nosotros ponemos el traslado; tus consumos, entradas y gastos personales corren por tu cuenta.',
+secretButton: 'Pregunta por tu cortesía secreta'
   },
   en: {
     nav: ['Home', 'Experiences', 'About', 'Contact'],
@@ -145,7 +148,10 @@ const copy = {
     reasons: [['Personal attention', 'We guide you before and throughout your experience.'], ['Plans made for you', 'Options for couples, families and groups.'], ['Local knowledge', 'Discover the places and details that make Panama special.']],
     ctaTitle: 'Ready to discover Panama?', ctaText: 'Tell us what you have in mind. We will help you find the right experience.',
     ctaButton: 'Chat on WhatsApp', footer: 'Experiences that become memories.', rights: 'All rights reserved.',
-    about: 'We are a local team passionate about sharing the best of Panama through thoughtful, welcoming and memorable experiences.'
+    about: 'We are a local team passionate about sharing the best of Panama through thoughtful, welcoming and memorable experiences.',
+secretTitle: 'We have a surprise for you… Are you ready to discover it?',
+secretText: 'If you stay in Panama for more than one day and book our City Tour or another additional experience, you may receive an exclusive courtesy: we will take you to discover a special place that is not part of your itinerary. The destination will remain a surprise. We provide the transportation; your purchases, admission fees, meals and personal expenses are at your own cost.',
+secretButton: 'Ask about your secret surprise'
   },
   pt: {
     nav: ['Início', 'Experiências', 'Sobre nós', 'Contato'],
@@ -217,8 +223,11 @@ const copy = {
     reasons: [['Atenção personalizada', 'Orientamos você antes e durante sua experiência.'], ['Planos sob medida', 'Opções para casais, famílias e grupos.'], ['Conhecimento local', 'Descubra lugares e detalhes que tornam o Panamá especial.']],
     ctaTitle: 'Pronto para descobrir o Panamá?', ctaText: 'Conte o que você tem em mente. Ajudaremos a encontrar a experiência ideal.',
     ctaButton: 'Fale pelo WhatsApp', footer: 'Experiências que se tornam lembranças.', rights: 'Todos os direitos reservados.',
-    about: 'Somos uma equipe local apaixonada por compartilhar o melhor do Panamá por meio de experiências cuidadosas, acolhedoras e memoráveis.'
-  }
+    about: 'Somos uma equipe local apaixonada por compartilhar o melhor do Panamá por meio de experiências cuidadosas, acolhedoras e memoráveis.',
+secretTitle: 'Temos uma surpresa para você… Está pronto para descobrir?',
+secretText: 'Se você permanecer mais de um dia no Panamá e reservar nosso City Tour ou outra experiência adicional, poderá receber uma cortesia exclusiva: levaremos você para conhecer um lugar especial que não faz parte do seu roteiro. O destino continuará sendo uma surpresa. Nós oferecemos o transporte; suas compras, entradas, refeições e despesas pessoais ficam por sua conta.',
+secretButton: 'Pergunte sobre sua surpresa secreta'
+  },
 };
 const wa = (message) => `https://wa.me/${PHONE}?text=${encodeURIComponent(message)}`;
 
@@ -308,6 +317,26 @@ export default function App() {
         <div className="about-image"><img src="https://images.unsplash.com/photo-1516026672322-bc52d61a55d5?auto=format&fit=crop&w=1200&q=85" alt="Naturaleza tropical"/><div className="image-caption"><Camera size={17}/> PANAMÁ, PARA DESCUBRIR</div></div>
         <div className="about-copy"><div className="eyebrow"><span/>{t.whyKicker}</div><h2>{t.whyTitle}</h2><p className="about-intro">{t.about}</p><div className="reasons">{t.reasons.map((r,i)=><div className="reason" key={r[0]}><span className="reason-icon">{[<MessageCircle/>,<Compass/>,<ShieldCheck/>][i]}</span><div><h3>{r[0]}</h3><p>{r[1]}</p></div></div>)}</div></div>
       </section>
+      <section className="secret-section">
+  <div className="secret-content">
+    <div className="eyebrow dark">
+      <span/> RICKY TRIP EXCLUSIVE
+    </div>
+    <div className="secret-icon">✦</div>
+    <h2>{t.secretTitle}</h2>
+    <p>{t.secretText}</p>
+    <a
+      className="btn gold"
+      href={wa(t.secretButton)}
+      target="_blank"
+      rel="noreferrer"
+    >
+      <MessageCircle size={17}/>
+      {t.secretButton}
+      <ArrowRight size={17}/>
+    </a>
+  </div>
+</section>
 
       <section className="contact-band" id="contacto"><div className="contact-text"><div className="eyebrow"><span/> RICKY TRIP PANAMÁ</div><h2>{t.ctaTitle}</h2><p>{t.ctaText}</p></div><a className="btn dark-btn" href={wa(t.ctaButton)} target="_blank" rel="noreferrer"><MessageCircle size={18}/>{t.ctaButton}<ArrowRight size={17}/></a></section>
     </main>
