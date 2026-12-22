@@ -276,7 +276,7 @@ export default function App() {
 
       <section className="contact-band" id="contacto"><div className="contact-text"><div className="eyebrow"><span/> RICKY TRIP PANAMÁ</div><h2>{t.ctaTitle}</h2><p>{t.ctaText}</p></div><a className="btn dark-btn" href={wa(t.ctaButton)} target="_blank" rel="noreferrer"><MessageCircle size={18}/>{t.ctaButton}<ArrowRight size={17}/></a></section>
     </main>
-
+<footer className="footer">
     <div className="footer-brand">
   <img
     src="/images/logo-ricky-trip.png"
@@ -286,7 +286,32 @@ export default function App() {
   <div>
     <p>{t.footer}</p>
   </div>
-</div><div className="footer-links"><a href="#experiencias">{t.nav[1]}</a><a href="#nosotros">{t.nav[2]}</a><a href="https://www.instagram.com/rickytrip507/" target="_blank" rel="noreferrer"><Instagram size={16}/> Instagram</a><a href={wa(t.contact)} target="_blank" rel="noreferrer"><MessageCircle size={16}/> WhatsApp</a></div><div className="copyright">© {new Date().getFullYear()} Ricky Trip Panamá. {t.rights}</div></footer>
-    <a className="whatsapp-float" href={wa(t.contact)} target="_blank" rel="noreferrer" aria-label="WhatsApp"><MessageCircle size={25}/></a>
-  </div>;
+</div>
+
+<div className="footer-links">
+  <a href="#experiencias">{t.nav[1]}</a>
+  <a href="#nosotros">{t.nav[2]}</a>
+  <a href="https://www.instagram.com/rickytrip507/" target="_blank" rel="noreferrer">
+    <Instagram size={16}/> Instagram
+  </a>
+  <a href={wa(t.contact)} target="_blank" rel="noreferrer">
+    <MessageCircle size={16}/> WhatsApp
+  </a>
+</div>
+
+<div className="copyright">
+  © {new Date().getFullYear()} Ricky Trip Panamá. {t.rights}
+</div>
+</footer>
+
+<a
+  className="whatsapp-float"
+  href={wa(t.contact)}
+  target="_blank"
+  rel="noreferrer"
+  aria-label="WhatsApp"
+>
+  <MessageCircle size={25}/>
+</a>
+</div>;
 }
