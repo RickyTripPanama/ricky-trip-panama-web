@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { ArrowRight, Menu, X, MapPin, Clock3, ShieldCheck, MessageCircle, Instagram, Compass, Waves, Mountain, Camera } from 'lucide-react';
-
+import Itinerary from "./Itinerary";
 const PHONE = '50765629520'; // Actualiza este número en caso de que cambie.
 const copy = {
   es: {
@@ -426,7 +426,7 @@ export default function App() {
         </div>
         <div className="hero-bottom"><span>08°58' N · 79°31' W</span><span>EXPERIENCIAS CON IDENTIDAD LOCAL</span></div>
       </section>
-
+<Itinerary />
       <section className="experiences section" id="experiencias">
         <div className="section-heading"><div><div className="eyebrow dark"><span/>{t.sectionKicker}</div><h2>{t.sectionTitle}</h2></div><p>{t.sectionText}</p></div>
         <div className="tour-grid">{t.tours.map((tour,i)=><article className="tour-card" key={tour[0]}><div className="tour-image"><img src={tour[3]} alt={tour[0]}/><span className="tour-number">0{i+1}</span></div><div className="tour-info"><div className="tour-meta"><MapPin size={13}/>{tour[2]}</div><h3>{tour[0]}</h3><p>{tour[1]}</p><a href={wa(tourMessage(tour[0]))} target="_blank" rel="noreferrer">{t.more} <ArrowRight size={15}/></a></div></article>)}</div>
