@@ -1,6 +1,6 @@
 
 import { useState } from "react";
-import "./Itinerary.css";
+import "./itinerary.css";
 
 const WHATSAPP = "50765629520";
 
